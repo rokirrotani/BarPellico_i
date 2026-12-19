@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="334" viewBox="0 0 1160 334" role="img" aria-labelledby="title desc">
+  <title id="title">Architettura di Caffè Pellico</title>
+  <desc id="desc">Il browser si collega a Nginx in HTTPS. Nginx serve i file generati da Vite e inoltra le richieste API a Express, che accede a MySQL tramite mysql2.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <path d="M0 0 7 3.5 0 7Z" fill="#9d542c"/>
+    </marker>
+    <style>
+      text { font-family: Arial, sans-serif; font-size: 19px; text-anchor: middle; fill: #624936 }
+      .title { font-family: Georgia, serif; font-weight: bold; font-size: 28px; fill: #301f17 }
+      .label { font-weight: bold; letter-spacing: 2px; font-size: 15px; fill: #82431e }
+      .edge { stroke: #9d542c; stroke-width: 2.4; fill: none; marker-end: url(#arrow) }
+      .box { fill: #fffcf6; stroke: #d7bea1; stroke-width: 1.5 }
+    </style>
+  </defs>
+  <rect width="1160" height="334" fill="#f8f2e9"/>
+  <rect x="260" y="21" width="874" height="292" rx="18" fill="#eee0cd"/>
+  <text class="label" x="403" y="56">VPS · UBUNTU</text>
+  <rect class="box" x="24" y="111" width="171" height="112" rx="12"/>
+  <text class="title" x="110" y="161">Browser</text>
+  <text x="110" y="193">Pubblico / CMS</text>
+  <path class="edge" d="M195 167H306"/>
+  <text x="250" y="151">HTTPS</text>
+  <rect x="310" y="111" width="186" height="112" rx="12" fill="#342119"/>
+  <text class="title" style="fill:#fff6e8" x="403" y="161">Nginx</text>
+  <text style="fill:#f4d0a6" x="403" y="193">Reverse proxy</text>
+  <path class="edge" d="M496 149H523V90H671"/>
+  <path class="edge" d="M496 185H523V242H671"/>
+  <text x="597" y="76">File statici</text>
+  <text x="597" y="226">/api/*</text>
+  <rect class="box" x="675" y="39" width="224" height="102" rx="12"/>
+  <text class="title" x="787" y="84">Build Vite</text>
+  <text x="787" y="115">React · JS · CSS</text>
+  <rect class="box" x="675" y="191" width="224" height="102" rx="12"/>
+  <text class="title" x="787" y="236">Node.js</text>
+  <text x="787" y="267">Express · systemd</text>
+  <path class="edge" d="M899 242H986"/>
+  <text x="942" y="226">mysql2</text>
+  <rect class="box" x="990" y="191" width="132" height="102" rx="12"/>
+  <text class="title" x="1056" y="236">MySQL</text>
+  <text x="1056" y="267">InnoDB</text>
+</svg>
